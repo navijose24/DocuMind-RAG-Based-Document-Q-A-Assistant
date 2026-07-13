@@ -1,0 +1,36 @@
+# ===========================
+# DocuMind — Dependencies
+# ===========================
+
+# --- Backend Framework ---
+# Note: chromadb pins fastapi internally, so we use >= to let pip resolve
+fastapi>=0.115.9
+uvicorn[standard]>=0.34.0
+
+# --- LLM Orchestration ---
+langchain>=0.3.25
+langchain-community>=0.3.24
+langchain-groq>=0.3.4
+langchain-text-splitters>=0.3.8
+
+# --- Vector Database ---
+chromadb>=1.0.7
+
+# --- Embeddings (free, local) ---
+sentence-transformers>=4.1.0
+
+# --- PDF Processing ---
+pdfplumber>=0.11.6
+
+# --- Configuration ---
+python-dotenv>=1.1.0
+pydantic-settings>=2.9.1
+
+# --- Frontend ---
+streamlit>=1.45.1
+
+# --- HTTP Client (for frontend → backend calls) ---
+httpx>=0.28.1
+
+# --- Utilities ---
+python-multipart>=0.0.20
